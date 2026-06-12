@@ -1,0 +1,4 @@
+interface:
+  display_name: "Food Label Safety Advisor"
+  short_description: "Food label safety and buying guidance."
+  default_prompt: "Use $food-label-safety-advisor to interpret this food label and give practical purchase advice."
